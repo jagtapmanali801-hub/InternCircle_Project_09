@@ -1,0 +1,10 @@
+InternCircle Project 09 — Suggested test inputs
+
+1. Login empty email/password: both required messages should appear.
+2. Login email: wrong-email -> "Enter a valid email address".
+3. Login password: short -> "Use at least 8 characters".
+4. Signup confirm password different from password -> "Passwords do not match".
+5. Signup terms unchecked -> "Please accept the terms to continue." after valid fields.
+6. Valid-looking login/signup -> demo success SnackBar; no credentials are stored or transmitted.
+
+Example password-strength input: Tr0ub4dor&3xyz (length, mixed case, digits and symbol).
